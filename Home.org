@@ -1,2 +1,4 @@
 *** Overfitting : 
-This is the state of model where a model matches the training data almost perfectly but does poorly for the validation and new Data.
+This is the state of model where the model matches the training data almost perfectly but does poorly for the validation and new Data.
+*** Underfitting : 
+This is the state of model where the model fails to capture important distinctions and patterns in the data, so it performs poorly even in the training data.
