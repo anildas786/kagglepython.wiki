@@ -1,0 +1,2 @@
+*** Overfitting : 
+This is the state of model where a model matches the training data almost perfectly.
